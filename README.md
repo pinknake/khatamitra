@@ -30,6 +30,29 @@ https://pinknake.github.io/khatamitra/test.html
 - Firebase Realtime Database
 - Chart.js
 
+📱 App Screenshots
+
+Dashboard
+
+"Dashboard" (screenshots/dashboard.png)
+
+Customer Management
+
+"Customer Form" (screenshots/customer-form.png)
+
+Reports
+
+"Reports" (screenshots/reports.png)
+
+Quick Actions
+
+"Quick Actions" (screenshots/quick-actions.png)
+
+App Logo
+
+"Khata Mitra Pro" (screenshots/app-logo.png)
+
+
 👨‍💻 Developer
 
 Independent App Creator
