@@ -34,19 +34,18 @@ https://pinknake.github.io/khatamitra/test.html
 
 Dashboard
 
-"Dashboard" (screenshots/dashboard.png)
-
+"Dashboard" (screenshots/Screenshot_20260312_194059.png)
 Customer Management
 
-"Customer Form" (screenshots/customer-form.png)
+"Customer Form" (screenshots/Screenshot_20260312_194045.png)
 
 Reports
 
-"Reports" (screenshots/reports.png)
+"Reports" (screenshots/Screenshot_20260312_194038.png)
 
 Quick Actions
 
-"Quick Actions" (screenshots/quick-actions.png)
+"Quick Actions" (screenshots/Screenshot_20260312_194034.png)
 
 App Logo
 
