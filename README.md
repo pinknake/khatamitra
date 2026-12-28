@@ -50,7 +50,7 @@ Quick Actions
 
 App Logo
 
-"Khata Mitra Pro" (screenshots/app-logo.png)
+"Khata Mitra Pro" (screenshots/IMG-20260308-WA0000 (1).png)
 
 
 👨‍💻 Developer
