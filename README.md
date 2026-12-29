@@ -20,27 +20,34 @@ https://pinknake.github.io/khatamitra/test.html
 - Firebase Realtime Database Integration
 - Bill Sharing and PDF/Print Support
 
-📱 App Screenshots
 
-Dashboard
+<h2>📱 Khata Mitra Pro – App Screenshots</h2>
 
-"Dashboard" (screenshots/Screenshot_20260312_194059.png)
+<h3>Dashboard</h3>
+<img src="screenshots/Screenshot_20260312_194059.png"
+     alt="Khata Mitra Pro Dashboard"
+     width="300">
 
-Customer Management
+<h3>Customer Management</h3>
+<img src="screenshots/Screenshot_20260312_194045.png"
+     alt="Customer Management"
+     width="300">
 
-"Customer Form" (screenshots/Screenshot_20260312_194045.png)
+<h3>Business Reports</h3>
+<img src="screenshots/Screenshot_20260312_194038.png"
+     alt="Business Reports"
+     width="300">
 
-Business Reports
+<h3>Quick Actions</h3>
+<img src="screenshots/Screenshot_20260312_194034.png"
+     alt="Quick Actions"
+     width="300">
 
-"Reports" (screenshots/Screenshot_20260312_194038.png)
+<h3>App Logo</h3>
+<img src="screenshots/IMG-20260308-WA0000 (1).png"
+     alt="Khata Mitra Pro Logo"
+     width="200">
 
-Quick Actions
-
-"Quick Actions" (screenshots/Screenshot_20260312_194034.png)
-
-App Logo
-
-"Khata Mitra Pro" (screenshots/IMG-20260308-WA0000%20%281%29.png)
 
 🛠️ Technologies Used
 
